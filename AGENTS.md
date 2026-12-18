@@ -1,4 +1,4 @@
-﻿# Agent instructions
+# Agent instructions
 
 Akari Studio company website: a static site served by GitHub Pages from `main` at the custom domain in `CNAME`. **Every merge to `main` deploys to production**, so never push to `main`. Use a branch and PR, and do not merge without the owner's explicit approval.
 
